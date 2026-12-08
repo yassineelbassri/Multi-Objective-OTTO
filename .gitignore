@@ -1,0 +1,24 @@
+﻿# Vidéos volumineuses
+*.mov
+*.avi
+
+# Fichiers temporaires
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données et checkpoints
+data/raw/
+data/processed/
+models/checkpoints/
+models/trained/
+
+# Secrets
+.env
